@@ -1,0 +1,16 @@
+﻿@using Day02.DAL.Entities
+@* @model List<Employee>
+@foreach(var item in Model)
+{
+    @item.Name
+} *@
+@model List<Employee>
+@foreach (var item in Model)
+{
+    <div>
+        <h3>@item.Id</h3>
+        <h3>@item.Name</h3>
+        <h3>@item.Salary</h3>
+    </div>
+}
+)
